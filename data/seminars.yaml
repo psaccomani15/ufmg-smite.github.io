@@ -9,6 +9,21 @@
 # Slide files are hosted on the site, in static/slides/, named YYYYMMDD-speaker-topic.pdf
 # (same names as in the group's shared Google Drive folder).
 
+- date: 2026-11-27
+  talks:
+    - speaker: Vinicius Gomes
+      title: On What Is Wrong with Higher-Order SMT and What We Are Doing to Fix It
+      slides: slides/20261127-vinicius-hoccfv.pdf
+  papers:
+    - title: "Velvet: A Foundational Multi-Modal Verifier for Imperative Programs in Lean"
+      authors: Vladimir Gladshtein et al.
+      venue: CAV 2026
+      url: https://ilyasergey.net/assets/pdf/papers/velvet-cav26.pdf
+    - title: Foundational Multi-Modal Program Verifiers
+      authors: Vladimir Gladshtein et al.
+      venue: POPL 2026
+      url: https://ilyasergey.net/assets/pdf/papers/loom-popl26.pdf
+
 - date: 2026-11-06
   talks:
     - speaker: Haniel Barbosa
